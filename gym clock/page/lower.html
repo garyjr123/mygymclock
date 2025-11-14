@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Clock</title>
+    <style>
+        body{
+            flex-direction: column;
+            gap:20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+            background-image: url("../asset/bg.avif");
+        }
+        .circle{
+            padding: 20px;
+            width: 200px;
+            height: 200px;
+            border-radius: 100%;
+            border: 30px solid rgb(10, 10, 10,.7);
+            background: rgba(26, 6, 206, 0.7);
+            color: white;
+            transition: .7s;
+            font-weight: bold;
+            
+        }
+         .back{
+            /* border-radius: 100px; */
+            background: rgb(211, 2, 2,.5);
+            padding: 20px;
+            width: 200px;
+            border-radius: 20px;
+            border: none;
+            color: white;
+            transition: .7s;
+            font-weight: bold;
+        }
+        .ag{
+            /* border-radius: 100px; */
+            background: rgb(2, 194, 2,.5);
+            padding: 20px;
+            width: 200px;
+            border-radius: 20px;
+            border: none;
+            color: white;
+            transition: .7s;
+            font-weight: bold;
+        }
+        h1{
+            font-family: arial;
+            color: white;
+        }
+        .con{
+            width: 390px;
+            height: 20px;
+            border: 1px solid;
+            overflow: hidden;
+        }
+        #bar{
+            width: 0px;
+            height: 20px;
+            transition: .7s;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div id="bar"></div>
+    </div>
+    <h1 id="num">0</h1>
+    <button class="circle" onclick="go()">Click</button>
+
+        <a href="lower.html"><button class="ag">Again?</button></a>
+        <a href="pick.html"><button class="back">Back</button></a>
+</body>
+<script>
+    var nums = 1;
+    function go(){
+        // nums++;
+        document.getElementById("num").innerHTML = nums++;
+        
+        if(nums == '10'){
+            document.getElementById("bar").style='width:10%;';
+        }
+        if(nums == '20'){
+            document.getElementById("bar").style='width:20%;';
+        }
+        if(nums == '30'){
+            document.getElementById("bar").style='width:30%;';
+        }
+        if(nums == '40'){
+            document.getElementById("bar").style='background:orange;width:40%;';
+        }
+        if(nums == '45'){
+            document.getElementById("bar").style='background:orange;width:47%;';
+        }
+        if(nums == '50'){
+            document.getElementById("bar").style='background:orange;width:50%;';
+        }
+        if(nums == '55'){
+            document.getElementById("bar").style='background:orange;width:55%;';
+        }
+        if(nums == '60'){
+            document.getElementById("bar").style='background:orange;width:60%;';
+        }
+        if(nums == '65'){
+            document.getElementById("bar").style='background:orange;width:65%;';
+        }
+        if(nums == '70'){
+            document.getElementById("bar").style='background:lightgreen;width:70%;';
+        }
+        if(nums == '76'){
+            document.getElementById("bar").style='background:lightgreen;width:76%;';
+        }
+        if(nums == '80'){
+            document.getElementById("bar").style='background:lightgreen;width:80%;';
+        }
+        if(nums == '89'){
+            document.getElementById("bar").style='background:lightgreen;width:89%;';
+        }
+        if(nums == '95'){
+            document.getElementById("bar").style='background:green;width:95%;';
+        }
+        if(nums == '100'){
+            document.getElementById("bar").style='background:green;width:100%;';
+        }
+    }
+</script>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Clock</title>
+    <style>
+        body{
+            flex-direction: column;
+            gap:20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+            background-image: url("../asset/bg.avif");
+        }
+        button{
+            padding: 20px;
+            width: 200px;
+            border-radius: 20px;
+            border: none;
+            background: rgba(26, 6, 206, 0.5);
+            color: white;
+            transition: .7s;
+            font-weight: bold;
+            
+        }
+        a{
+            color: black;
+            text-decoration: none;
+            
+        }
+        .rest{
+            background: rgb(252, 252, 4,.5);
+        }
+        div button{
+            width: 100px;
+        }
+        .go{
+            /* border-radius: 100px; */
+            background: rgb(2, 194, 2,.5);
+        }
+        .back{
+            /* border-radius: 100px; */
+            background: rgb(211, 2, 2,.5);
+        }
+        #again{
+            display: none;
+        }
+        .div{
+            display: flex;
+            flex-direction: row;
+        }
+    </style>
+</head>
+<body>
+<button id="one">50</button>
+<button id="two" class="rest">25</button>
+<button id="three">50</button>
+<button id="four" class="rest">25</button>
+<button id="five">50</button>
+<button id="six" class="rest">25</button>
+<div class="div">
+    <button class="go" id="st" onclick="goStart()">Go</button>
+    <a href="upper.html"><button class="go" id="again" onclick="goStart()">Again?</button></a>
+    <a href="pick.html"><button class="back">Back</button></a>
+</div>
+</body>
+<script>
+    var ones = 50;
+    var twos = 25;
+    var threes = 50;
+    var fours = 25;
+    var fives = 50;
+    var sixs = 25;
+    function goStart(){
+        firstTime();
+        document.getElementById("st").style='display:none;';
+        document.getElementById("again").style='display:block;';
+        
+    }
+    
+    function firstTime(){
+        // var ones = 50;
+          var f = setInterval(function(){
+            document.getElementById("one").innerHTML = ones--;
+            document.getElementById("one").style='background:blue;';
+            
+            if(ones == 0){
+                document.getElementById("one").innerHTML = "0";
+                document.getElementById("one").style='background: rgba(26, 6, 206, 0.5);';
+                clearInterval(f);
+                secondTime();
+            }
+        },1000);
+    }
+    function secondTime(){
+        // var ones = 50;
+          var s = setInterval(function(){
+            document.getElementById("two").innerHTML = twos--;
+            document.getElementById("two").style='background:yellow; color:black;';
+            
+            if(twos == 0){
+                document.getElementById("two").innerHTML = "0";
+                document.getElementById("two").style=' background: rgb(252, 252, 4,.5);';
+                clearInterval(s);
+                thirdTime();
+            }
+        },1000);
+    }
+
+    function thirdTime(){
+        // var ones = 50;
+          var f = setInterval(function(){
+            document.getElementById("three").innerHTML = threes--;
+            document.getElementById("three").style='background:blue;';
+            
+            if(threes == 0){
+                document.getElementById("three").innerHTML = "0";
+                document.getElementById("three").style='background: rgba(26, 6, 206, 0.5);';
+                clearInterval(f);
+                fourTime();
+            }
+        },1000);
+    }
+
+
+      function fourTime(){
+        // var ones = 50;
+          var s = setInterval(function(){
+            document.getElementById("four").innerHTML = fours--;
+            document.getElementById("four").style='background:yellow; color:black;';
+            
+            if(fours == 0){
+                document.getElementById("four").innerHTML = "0";
+                document.getElementById("four").style=' background: rgb(252, 252, 4,.5);';
+                clearInterval(s);
+                fiveTime();
+            }
+        },1000);
+    }
+
+      function fiveTime(){
+        // var ones = 50;
+          var f = setInterval(function(){
+            document.getElementById("five").innerHTML = fives--;
+            document.getElementById("five").style='background:blue;';
+            
+            if(fives == 0){
+                document.getElementById("five").innerHTML = "0";
+                document.getElementById("five").style='background: rgba(26, 6, 206, 0.5);';
+                clearInterval(f);
+                sixTime();
+            }
+        },1000);
+    }
+
+
+ function sixTime(){
+        // var ones = 50;
+          var s = setInterval(function(){
+            document.getElementById("six").innerHTML = sixs--;
+            document.getElementById("six").style='background:yellow; color:black;';
+            
+            if(sixs == 0){
+                document.getElementById("six").innerHTML = "Done";
+                document.getElementById("six").style=' background: rgb(252, 252, 4,.5);';
+                clearInterval(s);
+            }
+        },1000);
+    }
+</script>
+</html>
